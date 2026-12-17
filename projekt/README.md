@@ -16,15 +16,20 @@
 - clipspy 1.0.6
 
 ## Uruchomienie
-    pip install -r requirements.txt
+    pip install -r requirements.txt 
     python main.py    
     
-## Uruchomienie SI_AI.spec
-```powershell
-pyinstaller SI_AI.spec
-```
+Jeżeli 
+    ```pip install -r requirements.txt```
+nie działa spróbuj:
+    ```py -m pip install -r requirements.txt pyinstaller```
+
+## Uruchomienie za pomoca SI_AI.exe
+
+Zainstaluj dist.zip z ```https://github.com/MartynaStasiak06/SI_clips/releases/download/v1.0/dist.zip```, rozpakuj i otwórz plik SI_AI.exe.
+
 ## Struktura
 - baza_wiedzy/ - reguły clips
 - mechanizm_wnioskowania/ - obsługa wnioskowania
 - GUI/ - graficzny interfejs
-- zasoby - teksty napisane w JSON
+- zasoby/ - teksty napisane w JSON
