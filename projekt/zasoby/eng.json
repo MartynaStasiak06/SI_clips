@@ -1,0 +1,310 @@
+{
+    "ui":{
+        "title": "What species did you evolve from?",
+        "subtitle": "A Darwinian guide to discovering your true ancestry",
+        "result":"Result:",
+        "restart":"Start over",
+        "choices":"Your choices: ",
+        "no_question":"No question and no result",
+        "add":" -> "
+    },
+    "questions":{
+        "favorite-thing": {
+            "text": "My favorite thing to do is",
+            "options":{
+                "run":"Run",
+                "mate":"Mate",
+                "swim":"Swim",
+                "sleep":"Sleep",
+                "eat":"Eat",
+                "dont-understand":"I don't understand this chart (it's ok; no one expects you to)"
+            }
+        },
+        "run-how-fast":{
+            "text":"How fast?",
+            "options":{
+            "pretty-quick":"I'm pretty quick",
+            "fly":"So fast I fly",
+            "walk":"Kidding... I walk."}
+        },
+        "run-mostly-indoors":{
+            "text":"Mostly indoors?",
+            "options":{
+                "yes":"Yes",
+                "no":"No"
+            }
+        },
+        "run-own-or-rent":{
+            "text":"Do you own, or rent?",
+            "options":{
+                "pee-on-it":"If I pee on it, I own it right?",
+                "between-floors":"I'm in between floors at the moment"
+            }
+        },
+        "whats-on-your-ipod":{
+            "text":"What's on your ipod?",
+            "options":{
+                "kentucky":"``My old Kentucky Home``",
+                "hakuna":"``Hakuna Matata``"
+            }
+        },
+        "literally":{
+            "text":"Literally?",
+            "options":{
+                "yes":"Yes",
+                "no":"No"
+            }
+        },
+        "how-so":{
+            "text":"How so, then?",
+            "options":{
+                "in-my-dreams":"In my dreams",
+                "metaphocostam":"Metaphorically"
+            }
+        },
+        "with-haste":{
+            "text":"With haste?",
+            "options":{
+                "yes":"Yes",
+                "no":"No"
+            }
+        },
+        "hows-your-posture":{
+            "text":"How's your posture?",
+            "options":{
+                "bloody-good":"Bloody good, mate",
+                "quasimodo":"Quasimodo"
+            }
+        },
+        "hit-it-quit-it":{
+            "text":"Hit it & quit it?",
+            "options":{
+                "yes":"Yes",
+                "no":"No"
+            }
+        },
+        "stay-at-home-dad":{
+            "text":"Are you a stay at home dad?",
+            "options":{
+                "yes":"Yes",
+                "no":"No"
+            }
+        },
+        "swim-where":{
+        "text":"Where?",
+        "options":{
+                "the-sand":"The Sand",
+                "in-the-shallows":"In the shallows",
+                "the-deep-blue-sea":"The deep blue sea",
+                "no-the-deep":"No,the DEEP blue sea"
+            }
+        },
+        "shallows":{
+            "text":"What kind of shallows?",
+            "options":{
+                "sidewalk":"Sidewalk puddles",
+                "lakes":"Pond & lakes",
+                "streams":"Rivers & streams"
+            }
+        },
+        "swim-french-fries":{
+            "text":"Do you eat french fries?",
+            "options":{
+                "yes":"Yes, and pretzels",
+                "no":"No"
+            }
+        },
+        "boyancy":{
+            "text":"How's your buoyancy?",
+            "options":{
+                "rock":"I sink like a rock",
+                "tried":"I couldn't sink if I tried"
+            }
+        },
+        "swim-reacr":{
+            "text":"Recreationally?",
+            "options":{
+                "goof":"I like to goof around",
+                "intense":"I can be pretty intense"
+            }
+        },
+        "swim-alone":{
+            "text":"Alone?",
+            "options":{
+                "yes":"Yes",
+                "no":"No"
+            }
+        },
+        "swim-bummer":{
+            "text":"Bummer. Why?",
+            "options":{
+                "mean":"Because I'm mean",
+                "invisble":"Because I feel... Invisible"
+            }
+        },
+        "swim-with-who":{
+            "text":"With who?",
+            "options":{
+                "life-mate":"My life mate",
+                "facebook-friends":"All 15,000 of my facebook friends"
+            }
+        },
+        "are-you-scary":{
+            "text":"Are you scary?",
+            "options":{
+                "yes":"Yes",
+                "no":"No"
+            }
+        },
+        "swim-more-of":{
+            "text":"Which do you have more of?",
+            "options":{
+                "teeth":"Teeth",
+                "appendages":"Appendages"
+            }
+        },
+        "sleep-work-shift":{
+            "text":"`Cuz you work the graveyard shift?",
+            "options":{
+                "yes":"Yes",
+                "no":"No"
+            }
+        },
+        "cuddly":{
+            "text":"Are you cuddly?",
+            "options":{
+                "my_mom":"My mother says I am",
+                "other":"People other than my mother say I am"
+            }
+        },
+        "eat-what":{
+            "text":"What?",
+            "options":{
+                "no-meat":"No meat",
+                "with-blood":"Things with blood",
+                "not-picky":"Eh, I'm not that picky"
+            }
+        },
+        "eat-hippie":{
+            "text":"Are you a hippie?",
+            "options":{
+                "yes":"Yes",
+                "no":"No"
+            }
+        },
+        "eat-beard":{
+            "text":"Rockin' the beard?",
+            "options":{
+                "full-body":"Full-body",
+                "tats":"I'm more into tats"
+            }
+        },
+        "eat-vote":{
+            "text":"How do you vote?",
+            "options":{
+                "for-guns":"For guns",
+                "underground":"For the underground movement"
+            }
+        },
+        "climb-a-tree":{
+            "text":"Would you climb a tree to get it?",
+            "options":{
+                "yes":"Yes",
+                "no":"No"
+            }
+        },
+        "eat-so-lazy":{
+            "text":"Why so lazy?",
+            "options":{
+                "months-of-sleep":"I need 9 months of beauty sleep",
+                "trash-cans":"Trash cans are easier"
+            }
+        },
+        "how-quickly":{
+            "text":"How quickly?",
+            "options":{
+                "faster":"Faster than you'd think",
+                "slower-than":"Slower than you'd think"
+            }
+        },
+        "do-you-kill":{
+            "text":"Do you kill it?",
+            "options":{
+                "yes":"Yes",
+                "no":"No"
+            }
+        },
+        "why-nott":{
+            "text":"Why not",
+            "options":{
+                "someone-else-does":"'Cuz someone else does",
+                "steak-extra-rare":"I like my steak extra rare"
+            }
+        },
+        "how-long-it-takes":{
+            "text":"How long does it take?",
+            "options":{
+                "kill-later":"I tie it up out back and kill it later",
+                "seconds":"A few seconds",
+                "hours":"Hours"
+            }
+        }
+    },
+    "species":{
+        "belgium-milk-sheep":"Belgium Milk Sheep",
+        "woolly-yak":"Woolly Yak",
+        "grants-zebra":"Grant's Zebra",
+        "african-elephant":"African Elephant",
+        "garden-worm":"Garden Worm",
+        "alpine-marmot":"Alpine Marmot",
+        "northern-racoon":"Northern Raccoon",
+        "himalayn-black-bear":"Himalayan Black Bear",
+        "two-toed-sloth":"Two-Toed Sloth",
+        "rupells-griffin-vulture":"Ruppell's Griffin Vulture",
+        "horse-leech":"Horse Leech",
+        "black-widow-spider":"Black Widow Spider",
+        "saltwater-crocodile":"Saltwater Crocodile",
+        "burmese-python":"Burmese Python",
+        "brown-bat":"Brown Bat",
+        "giant-armadillo":"Giant Armadillo",
+        "koala-bear":"Koala Bear",
+        "desert-monitor":"Desert Monitor",
+        "probably-algae":"Probably Algae",
+        "feral-pigeon":"Feral Pigeon",
+        "thick-shelled-river-mussel":"Thick Shelled River Mussel",
+        "lesser-snow-goose":"Lesser Snow Goose",
+        "eurasion-river-otter":"Eurasian River Otter",
+        "red-pirhana":"Red Piranha",
+        "bull-shark":"Bull Shark",
+        "transparent-jellyfish":"Transparent Jellyfish",
+        "french-angelfish":"French Angelfish",
+        "yellowtail-barracuda":"Yellowtail Barracuda",
+        "viperfish":"Viperfish",
+        "giantsquid":"Giant Squid",
+        "bottlenose-dolphin":"Bottlenose Dolphin",
+        "pygmy-seahorse":"Pygmy Seahorse",
+        "turtle-dove":"Turtle Dove",
+        "miniature-schnauzer":"Miniature Schnauzer",
+        "cockroach":"Cockroach",
+        "quarterhorse":"Quarterhorse",
+        "african-lion":"African Lion",
+        "peregrine-falcon":"Peregrine Falcon",
+        "tanzania-ostrich":"Tanzania Ostrich",
+        "cheetah":"Cheetah",
+        "galapagos-tortoise":"Galapagos Tortoise",
+        "antilopine-kangaroo":"Antilopine Kangaroo",
+        "silverback-gorilla":"Silverback Gorilla"
+    },
+    "traits":{
+        "jock":"JOCK",
+        "flirt":"FLIRT",
+        "celebrity":"CELEBRITY",
+        "rebel":"REBEL",
+        "brainiac":"BRAINIAC",
+        "junkie":"JUNKIE",
+        "socialite":"SOCIALITE",
+        "anger-issues":"ANGER ISSUES",
+        "loaded":"LOADED",
+        "accident-prone":"ACCIDENT-PRONE"
+    }
+}
