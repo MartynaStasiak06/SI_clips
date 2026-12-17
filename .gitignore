@@ -1,0 +1,17 @@
+#python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+#pyinstaller
+build/
+dist/
+*.spec
+
+#vscode
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
